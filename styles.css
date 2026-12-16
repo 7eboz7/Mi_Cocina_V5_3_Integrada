@@ -25,3 +25,22 @@ input,select,textarea{background:#0d1316!important;border-color:#35444b!importan
 /* V5.3 integración: administración como vista independiente y metadatos compactos */
 .nav{grid-template-columns:repeat(4,1fr)}
 #view-admin{padding-bottom:20px}.admin-section{margin:10px 0}.admin-section>summary{min-height:42px;display:flex;align-items:center}.admin-section[open]{padding-bottom:10px}.last-buy{font-size:10px;color:#aebfc4;margin-top:4px;line-height:1.35}.cat-compare{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:7px 0;border-bottom:1px solid #2d3b41}.cat-compare b{font-size:11px;color:#e7eff1}.cat-compare small{font-size:10px;color:#b3c2c7;text-align:right}
+/* Correcciones de usabilidad V5.3 */
+.nav{position:sticky;top:0;z-index:30;background:#101518;padding:8px 0 10px;box-shadow:0 5px 12px #0007}
+.stats .stat{border-radius:11px;padding:9px 5px;border:1px solid transparent}
+.stats .stat:nth-child(1){background:#541f27;border-color:#a8424d;color:#ffe0e3}
+.stats .stat:nth-child(2){background:#543a16;border-color:#bd842a;color:#ffebc2}
+.stats .stat:nth-child(3){background:#17432d;border-color:#39875c;color:#d5ffe4}
+.stats .stat:nth-child(4){background:#34434b;border-color:#71838d;color:#edf5f8}
+.stats .stat span{color:inherit;font-weight:700}
+.store-current{display:inline-block;background:#633b12;color:#fff0c8;border:1px solid #d69a38;border-radius:8px;padding:7px 9px;margin:4px 0;font-size:12px;letter-spacing:.3px}
+.cash-details,.purchased-summary{border:1px solid #35464d;border-radius:9px;padding:9px;margin:9px 0;background:#172126;color:#e8eff1}
+.cash-details summary,.purchased-summary summary{cursor:pointer;font-size:11px;font-weight:750;color:#a9dfc0}
+.cash-details input{width:100%;margin-top:7px;padding:9px;border-radius:8px}
+.edit-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.edit-grid label{display:block;font-size:11px;color:#cbd7da;font-weight:700}
+.edit-grid input,.edit-grid select{display:block;width:100%;margin-top:5px;padding:9px;border:1px solid #35464d;border-radius:8px}
+.edit-grid .muted{grid-column:1/-1}
+.test-move-row{display:flex;align-items:center;gap:8px;padding:8px 0;border-bottom:1px solid #304047;font-size:11px;color:#dce6e9}
+.test-move-row input{width:auto}
+@media(max-width:390px){.edit-grid{grid-template-columns:1fr}}
