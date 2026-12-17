@@ -27,3 +27,14 @@ Validación técnica realizada en esta entrega:
 - `unzip -t` del paquete final.
 
 Pendiente de validar en dispositivo real: interacción táctil, desplazamiento con barra fija, instalación/actualización offline del Service Worker y restauración usando una copia real del teléfono.
+
+
+CORRECCIÓN ADMINISTRACIÓN (V5.4 - ADMIN 2)
+- Administración reorganizada en secciones principales 5.1 a 5.5.
+- Gestionar productos agrupa Agregar, Retirar y Editar producto.
+- Editar producto conserva el ID y no reescribe movimientos históricos; actualiza nombre/categoría del catálogo y la categoría de la lista pendiente.
+- Gestionar categorías agrupa Agregar, Retirar y Editar categoría.
+- Retirar categoría impide retirar categorías con productos activos; las categorías sin productos se archivan y no se eliminan referencias históricas.
+- Las secciones principales se contraen entre sí y permanecen cerradas inicialmente.
+- Clave localStorage y esquema de datos permanecen sin cambios.
+- Service Worker actualizado para forzar la descarga de esta corrección.
