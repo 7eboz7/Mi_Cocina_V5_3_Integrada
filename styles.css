@@ -44,3 +44,6 @@ input,select,textarea{background:#0d1316!important;border-color:#35444b!importan
 .test-move-row{display:flex;align-items:center;gap:8px;padding:8px 0;border-bottom:1px solid #304047;font-size:11px;color:#dce6e9}
 .test-move-row input{width:auto}
 @media(max-width:390px){.edit-grid{grid-template-columns:1fr}}
+
+/* V5.4 usability */
+.stat-filter{border:1px solid transparent;cursor:pointer;font:inherit;width:100%;text-align:center}.stat-filter.chosen{outline:2px solid #e4f5eb;outline-offset:2px}.exclude-btn{flex:0 0 34px!important;width:34px;height:34px;border:1px solid #75434a!important;border-radius:9px!important;background:#351e23!important;color:#ff9ca5!important;font-size:22px!important;line-height:1}.shop-item-head>button[data-open-product]{min-width:0}.shop-item-head .status{flex:0 0 auto}#establishmentHint:empty{display:none}
