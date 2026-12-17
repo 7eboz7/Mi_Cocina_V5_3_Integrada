@@ -38,3 +38,6 @@ CORRECCIÓN ADMINISTRACIÓN (V5.4 - ADMIN 2)
 - Las secciones principales se contraen entre sí y permanecen cerradas inicialmente.
 - Clave localStorage y esquema de datos permanecen sin cambios.
 - Service Worker actualizado para forzar la descarga de esta corrección.
+
+
+Corrección adicional de Compras (admin-4): un producto vuelve a aparecer en Compras cuando, después de una compra, su estado se cambia manualmente a AGOTADO o QUEDA POCO. Se permiten varias compras del mismo producto en una semana únicamente después de volver a marcarlo como pendiente en Inventario. Cada compra se conserva como un movimiento independiente.
