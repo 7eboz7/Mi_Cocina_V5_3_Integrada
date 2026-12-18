@@ -1,1 +1,1 @@
-Prueba temporal de acceso de escritura. No forma parte de la aplicación.
+Prueba temporal de edición confirmada.
