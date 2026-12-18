@@ -12,6 +12,7 @@ on:
       - 'icon-192.png'
       - 'icon-512.png'
       - 'android/**'
+      - 'README-ANDROID-APK.md'
       - '.github/workflows/android-apk.yml'
   workflow_dispatch:
 
