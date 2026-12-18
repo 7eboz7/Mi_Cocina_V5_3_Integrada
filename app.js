@@ -30,7 +30,6 @@ function ensureFamilyDirectories(target=data){
  target.serviceProviders=Array.isArray(target.serviceProviders)?target.serviceProviders:[];
  const lunchMoves=(target.purchases||[]).filter(m=>isLunchCategory(m.category)||(target.products||[]).some(p=>p.id===m.productId&&isLunchCategory(p.category)));
  const knownNames=[...target.familyRoster.map(x=>x.name),...(Array.isArray(target.familyMembers)?target.familyMembers:[]),...target.meals.flatMap(m=>m.memberNames||[m.member||'']),...lunchMoves.map(m=>m.member||lunchMemberName(m.productName))].map(x=>String(x||'').trim()).filter(Boolean);
- if(!knownNames.length)knownNames.push('Zoe','Paola','Caleb');
  for(const name of knownNames){if(!target.familyRoster.some(x=>familyNameKey(x.name)===familyNameKey(name)))target.familyRoster.push({id:'member-'+familyNameKey(name).replace(/[^a-z0-9]+/g,'-'),name,archived:false})}
  const placeNames=[...target.meals.map(m=>m.restaurantName||m.store||''),...lunchMoves.map(m=>m.store||m.restaurantName||m.establishmentName||'')].map(x=>String(x||'').trim()).filter(Boolean);
  for(const name of placeNames){if(!target.establishmentDirectory.some(x=>familyNameKey(x.name)===familyNameKey(name)))target.establishmentDirectory.push({id:'restaurant-'+familyNameKey(name).replace(/[^a-z0-9]+/g,'-'),name,archived:false})}
